@@ -22,4 +22,12 @@ D = Destination address, 16 bit hexadecimal number
   
 #Extension Headers  
   
-There are many types of extension headers, 256 are available, and the current valid headers are presented below. However, keep in mind that an invalid header field will result in the packet being dropped: The header has to be understood by all devices involved in the packets transmission; sender, routers, and recievers alike.
+There are many types of extension headers, 256 are available, and the current valid headers are presented below. However, keep in mind that an invalid header field will result in the packet being dropped: The header has to be understood by all devices involved in the packets transmission; sender, routers, and recievers alike.  
+  
+00 = ICMP header: See ICMP  
+  
+01 = UDP header: See UDP  
+  
+02 = TCP header: See TCP  
+  
+03 = Routing header: See Routing Header  
