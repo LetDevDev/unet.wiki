@@ -4,13 +4,15 @@ Unet Version 1, as to be expected, uses headers on its packets, their current fo
   
 Currently the fixed header is 41 bytes long, and appear's raw as follows.  
   
-VLLLLHHNNSSSSSSSSSSSSSSSSDDDDDDDDDDDDDDDD  
+VLLLLPHHNNSSSSSSSSSSSSSSSSDDDDDDDDDDDDDDDD  
   
 Where  
   
 V = Version byte, for UV1 will always be 1  
   
 L = Length bytes, 4 of them that contain a hexadecimal number, padded if needed.  
+  
+P = Priority byte, Decimal number between 0 and 9, 0 being highest priority  
   
 H = Hoplimit, is decremented everytime a router changes its route, a decimal number that is 2 digits long  
   
